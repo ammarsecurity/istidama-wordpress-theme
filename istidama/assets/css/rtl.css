@@ -1,0 +1,18 @@
+/* =========================================================
+   Istidama Theme — RTL adjustments
+   معظم التنسيقات تعتمد خصائص منطقية (inline-start/end) وتعمل تلقائياً.
+   هذه تعديلات إضافية للاتجاه من اليمين لليسار.
+   ========================================================= */
+
+body { direction: rtl; text-align: right; }
+
+.post-meta, .topbar-contact, .contact-list li, .footer-contact li { text-align: right; }
+
+.pagination .istidama-icon,
+.read-more .istidama-icon,
+.project-link .istidama-icon { transform: scaleX(-1); }
+
+.back-to-top { transform: translateY(20px) rotate(90deg); }
+.back-to-top.is-visible { transform: translateY(0) rotate(90deg); }
+
+.footer-menu a:hover { padding-inline-start: 0; padding-inline-end: 6px; }

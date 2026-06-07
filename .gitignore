@@ -1,0 +1,21 @@
+# نظام التشغيل
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# المحررات
+.vscode/
+.idea/
+*.sublime-*
+
+# سجلات ومؤقتات
+*.log
+*.tmp
+*.bak
+node_modules/
+
+# ملفات وردبريس الحساسة (لو اتضافت لاحقاً)
+wp-config.php
+
+# مؤقت رسالة الكوميت
+.gitmsg.tmp

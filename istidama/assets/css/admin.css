@@ -1,0 +1,118 @@
+/* =========================================================
+   Istidama Theme — Admin Options Panel
+   ========================================================= */
+
+.istd-wrap { max-width: 1100px; margin: 20px auto 60px; }
+
+.istd-header { background: linear-gradient(135deg, #1b7f5a, #0e5c8a); border-radius: 14px; padding: 28px 32px; color: #fff; margin-bottom: 24px; box-shadow: 0 10px 30px rgba(13,43,34,.18); }
+.istd-header-brand { display: flex; align-items: center; gap: 16px; }
+.istd-header-brand .dashicons { font-size: 40px; width: 40px; height: 40px; }
+.istd-header h1 { color: #fff; margin: 0; font-size: 24px; }
+.istd-header p { margin: 4px 0 0; opacity: .9; }
+
+.istd-layout { display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: start; }
+
+/* تبويبات جانبية */
+.istd-tabs { list-style: none; margin: 0; padding: 0; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,.05); position: sticky; top: 50px; }
+.istd-tabs li { margin: 0; }
+.istd-tab-link { display: flex; align-items: center; gap: 10px; padding: 14px 18px; color: #50575e; font-weight: 600; text-decoration: none; border-inline-start: 3px solid transparent; transition: all .2s; }
+.istd-tab-link:hover { background: #f4f8f6; color: #1b7f5a; box-shadow: none; }
+.istd-tab-link.active { background: #f0f8f4; color: #1b7f5a; border-inline-start-color: #1b7f5a; }
+.istd-tab-link .dashicons { font-size: 20px; }
+
+/* اللوحات */
+.istd-panels { background: #fff; border-radius: 14px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,.05); min-height: 400px; }
+.istd-panel { display: none; animation: istdFade .3s ease; }
+.istd-panel.active { display: block; }
+@keyframes istdFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.istd-panel h2 { margin-top: 0; padding-bottom: 16px; border-bottom: 2px solid #f0f0f1; font-size: 20px; color: #0d2b22; }
+
+/* الحقول */
+.istd-field { margin-bottom: 22px; }
+.istd-field > label { display: block; font-weight: 600; margin-bottom: 8px; color: #1d2327; }
+.istd-field input[type="text"], .istd-field input[type="email"], .istd-field input[type="url"], .istd-field input[type="number"], .istd-field textarea { width: 100%; max-width: 100%; padding: 10px 14px; border: 1.5px solid #dcdcde; border-radius: 8px; font-size: 14px; transition: border-color .2s; }
+.istd-field input:focus, .istd-field textarea:focus { border-color: #1b7f5a; box-shadow: 0 0 0 1px #1b7f5a; outline: none; }
+.istd-desc { color: #787c82; font-size: 13px; margin: 6px 0 0; }
+.istd-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+/* مفتاح التبديل */
+.istd-toggle { display: flex; align-items: center; gap: 12px; }
+.istd-switch { position: relative; display: inline-block; width: 50px; height: 28px; flex-shrink: 0; }
+.istd-switch input { opacity: 0; width: 0; height: 0; }
+.istd-slider { position: absolute; cursor: pointer; inset: 0; background: #ccd0d4; border-radius: 28px; transition: .3s; }
+.istd-slider::before { content: ""; position: absolute; height: 20px; width: 20px; inset-inline-start: 4px; top: 4px; background: #fff; border-radius: 50%; transition: .3s; }
+.istd-switch input:checked + .istd-slider { background: #1b7f5a; }
+.istd-switch input:checked + .istd-slider::before { transform: translateX(22px); }
+body.rtl .istd-switch input:checked + .istd-slider::before { transform: translateX(-22px); }
+.istd-toggle-label { font-weight: 600; }
+
+/* الوسائط */
+.istd-media-preview { width: 200px; height: 120px; border: 2px dashed #dcdcde; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; overflow: hidden; background: #f6f7f7; }
+.istd-media-preview img { display: none; max-width: 100%; max-height: 100%; object-fit: contain; }
+.istd-media-preview.has-image { border-style: solid; }
+.istd-media-preview.has-image img { display: block; }
+.istd-media-buttons { display: flex; gap: 8px; }
+
+/* الإجراءات */
+.istd-actions { margin-top: 24px; padding: 20px 0; position: sticky; bottom: 0; }
+.istd-actions .button-primary { background: #1b7f5a; border-color: #1b7f5a; padding: 6px 32px; height: auto; font-size: 15px; }
+.istd-actions .button-primary:hover { background: #0d2b22; border-color: #0d2b22; }
+
+/* عناوين فرعية وصناديق الأدوات */
+.istd-subhead { margin: 28px 0 16px; padding: 10px 0 10px 14px; border-inline-start: 4px solid #1b7f5a; background: #f4f8f6; border-radius: 0 8px 8px 0; font-size: 15px; color: #0d2b22; }
+.istd-tool-box { border: 1px solid #e3ece8; border-radius: 12px; padding: 22px; margin-bottom: 20px; background: #fbfdfc; }
+.istd-tool-box h3 { margin: 0 0 6px; color: #0d2b22; }
+.istd-tool-box textarea { font-family: monospace; margin: 10px 0; }
+.istd-tool-danger { border-color: #f3c2c2; background: #fdf6f6; }
+.istd-tool-danger .button-link-delete { color: #b32d2e; }
+.istd-field select { width: 100%; max-width: 100%; padding: 9px 14px; border: 1.5px solid #dcdcde; border-radius: 8px; font-size: 14px; background: #fff; }
+
+/* metabox */
+.istidama-metabox p { margin-bottom: 14px; }
+.istidama-metabox label { display: block; margin-bottom: 4px; }
+
+/* ====== شاشة التفعيل ====== */
+.istd-activation-wrap { max-width: 620px; margin: 60px auto; }
+.istd-activation-card { background: #fff; border-radius: 18px; padding: 48px 40px; text-align: center; box-shadow: 0 20px 60px rgba(13,43,34,.15); border-top: 5px solid #1b7f5a; }
+.istd-activation-icon { width: 84px; height: 84px; margin: 0 auto 20px; border-radius: 50%; background: linear-gradient(135deg, #1b7f5a, #0e5c8a); display: flex; align-items: center; justify-content: center; }
+.istd-activation-icon .dashicons { color: #fff; font-size: 40px; width: 40px; height: 40px; }
+.istd-activation-card h1 { font-size: 24px; margin: 0 0 10px; color: #0d2b22; }
+.istd-activation-lead { color: #6b7c76; font-size: 15px; margin-bottom: 28px; }
+.istd-activation-form { display: flex; flex-direction: column; gap: 12px; max-width: 420px; margin: 0 auto 28px; text-align: start; }
+.istd-activation-form label { font-weight: 600; color: #1d2327; }
+.istd-activation-form input { padding: 14px 16px; border: 1.5px solid #dcdcde; border-radius: 10px; font-size: 15px; text-align: center; letter-spacing: 1px; font-family: monospace; }
+.istd-activation-form input:focus { border-color: #1b7f5a; box-shadow: 0 0 0 1px #1b7f5a; outline: none; }
+.istd-activation-form .button-hero { background: #1b7f5a !important; border-color: #1b7f5a !important; border-radius: 10px !important; justify-content: center; text-align: center; }
+.istd-activation-form .button-hero:hover { background: #0d2b22 !important; }
+.istd-dev-box { background: #f4f8f6; border-radius: 12px; padding: 20px; margin-top: 10px; }
+.istd-dev-title { display: block; font-weight: 700; color: #0d2b22; margin-bottom: 12px; font-size: 13px; }
+.istd-dev-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 13px; }
+.istd-dev-grid a, .istd-dev-grid span { color: #50575e; display: inline-flex; align-items: center; gap: 6px; justify-content: center; }
+.istd-dev-grid .dashicons { color: #1b7f5a; font-size: 18px; }
+
+/* ====== بطاقة المطوّر داخل اللوحة ====== */
+.istd-developer-card { margin-top: 24px; background: linear-gradient(135deg, #0d2b22, #134c3a); color: #cfe3da; border-radius: 14px; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.istd-developer-info { display: flex; align-items: center; gap: 14px; }
+.istd-developer-info .dashicons { font-size: 34px; width: 34px; height: 34px; color: #f2a93b; }
+.istd-developer-info strong { display: block; color: #fff; }
+.istd-developer-info span { font-size: 13px; }
+.istd-developer-links { display: flex; align-items: center; gap: 10px; }
+.istd-developer-links a { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.1); color: #fff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.istd-developer-links a:hover { background: #f2a93b; color: #2b1f00; }
+.istd-deactivate-form { margin: 0; }
+.istd-deactivate-btn { background: transparent; border: 1px solid rgba(255,255,255,.3); color: #cfe3da; border-radius: 8px; padding: 8px 16px; cursor: pointer; font-size: 13px; transition: .2s; }
+.istd-deactivate-btn:hover { background: rgba(255,0,0,.15); border-color: rgba(255,120,120,.6); color: #fff; }
+
+@media (max-width: 600px) {
+	.istd-dev-grid { grid-template-columns: 1fr; }
+	.istd-developer-card { flex-direction: column; align-items: stretch; text-align: center; }
+	.istd-developer-links { justify-content: center; }
+}
+
+@media (max-width: 782px) {
+	.istd-layout { grid-template-columns: 1fr; }
+	.istd-tabs { position: static; display: flex; flex-wrap: wrap; }
+	.istd-tab-link { border-inline-start: 0; border-bottom: 3px solid transparent; }
+	.istd-tab-link.active { border-bottom-color: #1b7f5a; border-inline-start: 0; }
+	.istd-row { grid-template-columns: 1fr; }
+}

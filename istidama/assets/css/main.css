@@ -81,7 +81,7 @@ ul { margin: 0; padding: 0; }
 .social-links a:hover { background: var(--istidama-accent); color: #2b1f00; transform: translateY(-2px); }
 
 /* ---------- الهيدر ---------- */
-.site-header { background: #fff; box-shadow: 0 2px 20px rgba(13,43,34,.06); position: sticky; top: 0; z-index: 100; transition: box-shadow var(--istidama-transition); }
+.site-header { background: #fff; box-shadow: 0 2px 20px rgba(13,43,34,.06); position: sticky; top: 0; z-index: 300; transition: box-shadow var(--istidama-transition); }
 .header-inner { display: flex; align-items: center; gap: 24px; min-height: 78px; }
 .site-branding { flex-shrink: 0; }
 .custom-logo { max-height: 56px; width: auto; }
@@ -348,7 +348,7 @@ body.rtl .goal-arrow .istidama-icon { transform: scaleX(-1); }
 .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.3fr 1.3fr; gap: 40px; }
 .footer-brand { display: flex; align-items: center; gap: 10px; color: #fff; font-size: 22px; font-weight: 900; margin-bottom: 16px; }
 .footer-brand .istidama-icon { color: var(--istidama-accent); }
-.footer-logo { max-height: 50px; margin-bottom: 16px; filter: brightness(0) invert(1); }
+.footer-logo { max-height: 50px; margin-bottom: 16px; }
 .footer-about p { color: #9fbcb1; margin-bottom: 20px; }
 .footer-col .widget-title { color: var(--istidama-footer-head); border-color: rgba(255,255,255,.1); }
 .footer-menu, .footer-contact { list-style: none; }
